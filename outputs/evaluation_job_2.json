@@ -1,0 +1,76 @@
+{
+    "mode": "degradation_sweep",
+    "backend": "onnxruntime",
+    "dataset_dir": "data\\train",
+    "total_samples": 40,
+    "jpeg_sweep": {
+        "Q_90": {
+            "accuracy": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "auc_roc": 1.0,
+            "average_precision": 1.0,
+            "eer": 0.0,
+            "eer_threshold": 0.7964119911193848,
+            "true_negatives": 20,
+            "false_positives": 0,
+            "false_negatives": 0,
+            "true_positives": 20,
+            "dataset_name": "JPEG-Q90",
+            "total_samples": 40
+        },
+        "Q_50": {
+            "accuracy": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "auc_roc": 1.0,
+            "average_precision": 1.0,
+            "eer": 0.0,
+            "eer_threshold": 0.8798711895942688,
+            "true_negatives": 20,
+            "false_positives": 0,
+            "false_negatives": 0,
+            "true_positives": 20,
+            "dataset_name": "JPEG-Q50",
+            "total_samples": 40
+        }
+    },
+    "blur_sweep": {
+        "Kernel_3": {
+            "accuracy": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "auc_roc": 1.0,
+            "average_precision": 1.0,
+            "eer": 0.0,
+            "eer_threshold": 0.8880234360694885,
+            "true_negatives": 20,
+            "false_positives": 0,
+            "false_negatives": 0,
+            "true_positives": 20,
+            "dataset_name": "Blur-K3",
+            "total_samples": 40
+        }
+    },
+    "downscale_sweep": {
+        "Scale_0.5": {
+            "accuracy": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "auc_roc": 1.0,
+            "average_precision": 1.0,
+            "eer": 0.0,
+            "eer_threshold": 0.863517165184021,
+            "true_negatives": 20,
+            "false_positives": 0,
+            "false_negatives": 0,
+            "true_positives": 20,
+            "dataset_name": "Downscale-0.5",
+            "total_samples": 40
+        }
+    }
+}
